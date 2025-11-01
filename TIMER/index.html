@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <style>
+            .container {
+                width: 500px;
+                margin: auto;
+                text-align: center;
+            }
+            .timer {
+                font-size: 2rem;
+                margin: 20px auto;
+            }
+            .plusbtn {
+                font-size: 3rem;
+                margin: 10px;
+                padding: 0 22px;
+            }
+            .minusbtn {
+                font-size: 3rem;
+                margin: 10px;
+                padding: 0 22px;
+            }
+            button:disabled {
+                opacity: 0.5;
+                cursor: not-allowed;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>mindful breathing timer</h1>
+            <div class="timer">breath in</div>
+            <button class="start">start</button>
+            <button class="stop">stop</button>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>

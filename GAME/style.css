@@ -1,0 +1,69 @@
+/* reset conde starts */
+* {
+    box-sizing: border-box;
+    outline: none;
+    margin: 0;
+    text-decoration: none;
+    list-style-type: none;
+    font-weight: 400;
+    padding: 0;
+}
+/* reset conde starts */
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    background-color: rgb(3, 71, 71);
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    width: 32rem;
+    height: 20rem;
+    background-color: rgb(1, 51, 1);
+    color: #ffffff;
+    padding: 1rem;
+    font-size: 1.3rem;
+    border-radius: 1rem;
+    box-shadow: 0.1rem 0.2rem 1rem gray;
+}
+.card:hover {
+    box-shadow: 0.51rem 0.82rem 2rem gray;
+}
+.card-title {
+    text-align: center;
+    margin: 0 0 15px 0;
+}
+
+input {
+    width: 40%;
+    padding: 5px;
+    border-radius: 8px;
+    border: none;
+    margin: 0 12px;
+    color: #ffffff;
+    font-size: 1rem;
+}
+.btn {
+    display: flex;
+    justify-content: flex-end;
+}
+#check {
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    color: #ffffff;
+    margin: 11px 11px 0 0;
+    font-size: 1rem;
+}
+.form-field {
+    display: flex;
+    justify-content: space-between;
+}
+p {
+    text-align: center;
+}
+.large-text {
+    font-size: 1.45rem;
+    color: darkblue;
+}

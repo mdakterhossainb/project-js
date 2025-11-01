@@ -1,0 +1,44 @@
+/* reset code starts */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* reset code ends */
+h1 {
+    text-align: center;
+    font-size: 3rem;
+}
+
+/* post starts here  */
+.posts {
+    width: 100%;
+    background-color: aliceblue;
+    padding: 1rem;
+    color: #000;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.post {
+    width: 23%;
+    margin: 0.2rem;
+    transition: all 2s;
+    box-shadow: 0px 4px 16px 0 rgba(0, 0, 0, 0.2);
+    padding: 1rem;
+}
+.post:hover {
+    box-shadow: 0px 11px 16px 0 rgba(0, 0, 0, 0.2);
+}
+/* post starts ends */
+@media screen and (max-width: 992px) {
+    .post {
+        width: 48%;
+    }
+}
+@media screen and (max-width: 600px) {
+    .post {
+        width: 100%;
+    }
+}
